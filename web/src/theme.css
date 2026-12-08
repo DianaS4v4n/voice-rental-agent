@@ -234,3 +234,7 @@
 /* The wave canvas reserves ~44px above the button; at rest there is no wave, so the hint may sit in it. */
 .kit-conv__empty{margin-bottom:-28px;position:relative;z-index:1}
 @media (min-width:861px) and (max-height:820px){.kit-conv__empty{margin-bottom:-10px}}
+
+/* Note line: icon and text centred on one axis (the icon sat higher than the text). */
+.vr-request__note{align-items:center}
+.vr-request__note > svg{margin-top:0 !important}
